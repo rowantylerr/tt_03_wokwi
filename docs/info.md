@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Takes 4 input bits and produces the 7 bit Hamming Code that responds to the input bits
 
 ## How to test
 
-Explain how to use your project
+Use the 4 input bits to provide an input sequence, and watch as the output changes to produce the hamming code.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None
